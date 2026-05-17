@@ -1,0 +1,16 @@
+lucky_numbers = [6, 9, 12, 17, 20, 26]
+friends = ["Serena", "Blair", "Nate", "Dan", "Blair", "Jenny",]
+friends.remove("Jenny")
+print(friends)
+print(len(friends))
+print(len(friends[0]))
+print("Vanessa" in friends)
+print(friends.count("Blair"))
+friends.sort()
+print(friends)
+lucky_numbers.reverse()
+print(lucky_numbers)
+numbers_cloned = lucky_numbers.copy()
+print(numbers_cloned.pop())
+print(lucky_numbers)
+print(numbers_cloned)
